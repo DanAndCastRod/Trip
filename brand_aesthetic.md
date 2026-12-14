@@ -20,34 +20,35 @@ La estetica de TRIP nace del choque entre reflejo, ruido y desplazamiento. Debe 
 
 ## Paleta base
 
-- Void Black: `#09090D`
+- Void Black (Background Dark): `#080711`
+- Surface Dark: `#0B0D17`
 - Deep Blue: `#1F1659`
-- Primary Purple: `#9B44F2`
-- Aqua: `#04D99D`
-- Cream Sand: `#FFDF92`
-- Crimson: `#A82139`
+- Mineral White (Background Light / Texto Principal): `#ECEEF6`
+- Neon Aqua (Primary): `#00F0FF`
+- Neon Magenta (Secondary / Elemento Fuego): `#E02475`
+- Electric Sky (Accent): `#38BDF8`
+- Neon Purple (Static / Interferencia): `#9B44F2`
+- Border Sky: `#0284C7`
 
 ## Reglas de uso del color
 
-- el negro y el azul profundo deben sostener la base
-- purpura y aqua funcionan como campo electrico y senal de identidad
-- cream sand sirve como respiracion humana dentro del sistema
-- crimson se reserva para ruptura, alarma o catarsis
-- no usar todos los acentos al mismo tiempo sin una jerarquia clara
+- `#080711` (Void) y `#1F1659` (Deep Blue) sostienen la base nocturna del universo
+- `#00F0FF` (Neon Aqua) y `#38BDF8` (Electric Sky) operan como señal principal, bordes activos y acentos de lectura fría
+- `#E02475` (Neon Magenta) se reserva para ruptura, propulsión (elemento Fire / OS), alertas y estados críticos (`SOLD OUT`)
+- `#9B44F2` (Neon Purple) acentúa interferencias glitch y acciones de activación (`INITIATE SEQUENCE`)
+- `#ECEEF6` (Blanco Mineral Frío) sustituye por completo cualquier blanco hueso o crema cálido heredado
+- no usar todos los acentos al mismo tiempo sin una jerarquía clara
 
-## Tipografia
+## Tipografía
 
 ### Logotipo
-`California-medium`
+`Permanent Marker` (equivalente web de `California-medium`)
 
 ### Titulares y golpes visuales
-`Revista`
+`Black Ops One` (equivalente web de `Revista`)
 
 ### Cuerpo y UI
 `Poppins`
-
-### Detalles, fechas y notas
-`rusticprinted`
 
 ## UI y composicion
 

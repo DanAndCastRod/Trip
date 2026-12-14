@@ -1,39 +1,29 @@
 # Guía de Diseño - Trip
 
-## 1. Paleta de Colores
-La identidad visual utiliza paletas contrastantes para reforzar la idea de "viaje" y "dualidad".
+## 1. Paleta de Colores (Unificada con `bandThemes.ts`)
+La identidad visual utiliza un contraste nocturno frío y eléctrico para reforzar la idea de "viaje", reflejo e interferencia cósmica. Queda prohibido usar fondos o acentos cálidos hueso o crema heredados.
 
-### Paleta Principal 1 (Purple/Teal/Cream)
-- **Primary Purple:** `#9B44F2`
-- **Deep Blue:** `#1F1659`
-- **Aqua:** `#04D99D`
-- **Forest Green:** `#038C5A`
-- **Cream/Sand:** `#FFDF92`
-
-### Paleta Principal 2 (Vibrant Blue/Green)
-- **Vibrant Blue:** `#4227F2`
-- **Aqua:** `#04D99D`
-- **Medium Green:** `#04BF8A`
-- **Dark Green:** `#025939`
-- **Brown/Earth:** `#AF7245`
-
-### Paleta Complementaria (Warm/Aggressive)
-- **Crimson:** `#A82139`
-- **Royal:** `#80238C`
-- **Violet:** `#732E8F`
-- **Electric:** `#883DF2`
-- **Bright Red:** `#D92E1E`
+### Paleta Oficial TRIP
+- **Void Black (Fondo Oscuro Principal):** `#080711`
+- **Surface Dark:** `#0B0D17`
+- **Deep Blue (Base Cromática):** `#1F1659`
+- **Mineral White (Blanco Mineral Frío / Texto y Superficie Clara):** `#ECEEF6`
+- **Neon Aqua (Primario):** `#00F0FF`
+- **Neon Magenta (Secundario / Elemento Fuego):** `#E02475`
+- **Electric Sky (Acento / Elemento Tierra):** `#38BDF8`
+- **Neon Purple (Interferencia / Glitch):** `#9B44F2`
+- **Border Sky / Badge:** `#0284C7`
 
 ## 2. Tipografía
-- **Logotipo Principal:** `California-medium` (Estilo pincelada/gestual).
-- **Títulos / Impacto:** `Revista` (Estilo Stencil/Industrial).
-- **Cuerpo de Texto:** `Poppins` (Bold 700 para jerarquías, Regular para lectura).
-- **Detalles / Fechas:** `rusticprinted`.
+- **Logotipo Principal:** `Permanent Marker` (gestual / pincelada; referencia original `California-medium`).
+- **Títulos / Impacto:** `Black Ops One` (stencil / industrial; referencia original `Revista`).
+- **Cuerpo de Texto:** `Poppins` (Light 300, Regular 400, Bold 700 para jerarquías).
 
 ## 3. Elementos Visuales
-- **Conceptos Gráficos:** Siluetas, espejos, reflejos, distorsión líquida.
-- **Fondo:** Se sugiere el uso de negro o fondos muy oscuros para resaltar los colores neón/vibrantes.
+- **Conceptos Gráficos:** Siluetas, espejos fracturados, reflejos líquidos, distorsión cromática controlada.
+- **Fondo:** Void `#080711` y gradiente profundo hacia `#1F1659` para resaltar `#00F0FF`, `#E02475` y `#38BDF8`.
+- **Sello del Colectivo:** Badge garante de Releven (`https://releven.cc`) y crédito de infraestructura URiT (`https://urit.services`) en el pie de página.
 
 ## 4. Estilo Fotográfico
-- **Iluminación:** Contrastes altos, uso de sombras para crear siluetas.
-- **Atmósfera:** Introspectiva pero potente.
+- **Iluminación:** Contrastes altos, siluetas, tratamiento monocromo en reposo con activación cromática al foco.
+- **Atmósfera:** Nocturna, cósmica, introspectiva y de alto impacto escénico.
