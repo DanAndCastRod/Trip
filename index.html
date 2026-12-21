@@ -61,6 +61,7 @@
     <main>
         <!-- Hero Section (THE MIRROR) -->
         <section id="home" class="hero">
+            <div id="mirror-stage" class="mirror-stage" aria-hidden="true"></div>
             <div class="mirror-shard shard-left"></div>
             <div class="mirror-shard shard-right"></div>
             
@@ -68,12 +69,12 @@
                 <img src="./media/Identidad (Diseño)/Logo_wt.png" alt="TRIP" class="hero-logo">
                 <p class="hero-subtitle glitch" data-text="ENJOY THE TRIP">ENJOY THE TRIP</p>
                 
-                <a href="#manifiesto" class="btn-trip">INITIATE SEQUENCE</a>
+                <a href="#manifiesto" class="btn-trip" data-action="initiate-sequence">INITIATE SEQUENCE</a>
             </div>
 
             <!-- Scroll Indicator -->
-            <div style="position: absolute; bottom: 30px; animation: bounce 2s infinite;">
-                <span class="font-heading" style="font-size: 0.8rem; color: var(--color-mineral);">SCROLL TO DESCEND</span>
+            <div class="hero-scroll-indicator">
+                <span class="font-heading">SCROLL TO DESCEND</span>
             </div>
         </section>
 
@@ -237,7 +238,63 @@
         </p>
     </footer>
 
+    <!-- Persistent Analog/Mirror Audio Console -->
+    <aside id="trip-player" class="trip-player" aria-label="Consola sonora TRIP">
+        <div class="trip-player__transport">
+            <button type="button" class="trip-player__btn trip-player__btn--sm" data-action="prev-track" aria-label="Pista anterior">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+                    <polygon points="19 20 9 12 19 4 19 20"></polygon>
+                    <line x1="5" y1="5" x2="5" y2="19"></line>
+                </svg>
+            </button>
+            <button type="button" class="trip-player__btn trip-player__btn--play" data-action="toggle-play" aria-pressed="false" aria-label="Reproducir atmosfera sonora">
+                <svg class="icon-play" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                </svg>
+                <svg class="icon-pause" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="display: none;">
+                    <rect x="6" y="4" width="4" height="16"></rect>
+                    <rect x="14" y="4" width="4" height="16"></rect>
+                </svg>
+            </button>
+            <button type="button" class="trip-player__btn trip-player__btn--sm" data-action="next-track" aria-label="Siguiente pista">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="square" aria-hidden="true">
+                    <polygon points="5 4 15 12 5 20 5 4"></polygon>
+                    <line x1="19" y1="5" x2="19" y2="19"></line>
+                </svg>
+            </button>
+        </div>
+
+        <div class="trip-player__meta">
+            <div class="trip-player__top-meta">
+                <span class="trip-player__dot" aria-hidden="true"></span>
+                <span class="trip-player__status" data-role="player-status">STANDBY</span>
+                <span class="trip-player__phase" data-role="track-phase">FASE I // LA SUPERFICIE</span>
+            </div>
+            <div class="trip-player__title" data-role="track-title">Vision Nocturna</div>
+        </div>
+
+        <div class="trip-player__wave-wrap" aria-hidden="true">
+            <canvas class="trip-player__wave" data-role="waveform" width="220" height="36"></canvas>
+        </div>
+
+        <div class="trip-player__modes" role="group" aria-label="Modo visual Mirror Interference">
+            <button type="button" class="trip-player__mode is-active" data-mode="refraction" aria-pressed="true">Refraccion</button>
+            <button type="button" class="trip-player__mode" data-mode="interference" aria-pressed="false">Interferencia</button>
+            <button type="button" class="trip-player__mode" data-mode="calm" aria-pressed="false">Calma</button>
+        </div>
+
+        <label class="trip-player__volume" aria-label="Volumen de consola">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+            </svg>
+            <input type="range" min="0" max="1" step="0.05" value="0.65" data-role="volume" aria-label="Nivel de volumen">
+        </label>
+    </aside>
+
     <!-- Scripts -->
+    <script type="module" src="./scripts/trip-player.js"></script>
+    <script type="module" src="./scripts/mirror-interference.js"></script>
     <script>
         // Header scroll effect
         window.addEventListener('scroll', () => {
