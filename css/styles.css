@@ -811,6 +811,14 @@ footer {
         display: inline-flex;
     }
 
+    .hero {
+        padding: 5.5rem 1.25rem 11rem;
+    }
+
+    .hero-scroll-indicator {
+        bottom: 132px;
+    }
+
     .hero-subtitle {
         font-size: 1rem;
         letter-spacing: 4px;
